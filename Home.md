@@ -10,3 +10,6 @@ Here are the main pages for this wiki:
 Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. 
 
 ## General Resources
+### Emails
+* Tim Cochrane: [tcochran@illinois.edu]()
+* Debra Larson: [dlarson@illinois.edu]()
