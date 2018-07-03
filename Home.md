@@ -3,7 +3,7 @@
 I want this to be a place where we keep some documentation as a trial run for the future of how github could be used by ISS. 
 
 Here are the main pages for this wiki:
-* [Hybrid Engine Design]()
+* [Hybrid Engine Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Hybrid-Engine-Design)
 * [Structural Design]()
 * [Electronics Design]()
 
