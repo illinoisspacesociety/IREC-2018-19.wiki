@@ -1,1 +1,1 @@
-Email iss.ae.illinois@gmail about helping with the wiki. Also check out our website at [http://iss.ae.illinois.edu/]()
+Email [iss.ae.illinois@gmail]() about helping with the wiki. Also check out our website at [http://iss.ae.illinois.edu/]()
