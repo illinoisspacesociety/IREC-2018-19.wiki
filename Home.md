@@ -4,7 +4,7 @@ I want this to be a place where we keep some documentation as a trial run for th
 
 Here are the main pages for this wiki:
 * [Hybrid Engine Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Hybrid-Engine-Design)
-* [Structural Design]()
+* [Structural Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Structural-Design)
 * [Electronics Design]()
 
 Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. 
