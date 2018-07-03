@@ -1,6 +1,6 @@
 ## Welcome to the IREC-2018-19 wiki!
 ***
-I want this to be a place where we keep some documentation as a trial run for the future of how github could be used by ISS. 
+I want this to be a place where we keep some documentation as a trial run for the future of how github could be used by ISS. This wiki is just like any other, which is a good thing because wikis are incredibly useful. This is also a fairly simple way to organize our information. The language the pages are in is known as [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and is very simple to use and format in a very clean way (none of this needs to look particularly pretty).
 
 Here are the main pages for this wiki:
 * [Hybrid Engine Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Hybrid-Engine-Design)
