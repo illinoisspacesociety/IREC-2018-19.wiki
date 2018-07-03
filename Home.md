@@ -6,6 +6,9 @@ Here are the main pages for this wiki:
 * [Hybrid Engine Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Hybrid-Engine-Design)
 * [Structural Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Structural-Design)
 * [Electronics Systems](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Electronic-Systems)
+* [Documentation]()
+* [IREC Rules and Regulations]()
+* [Rocket Requirements]()
 
 Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. 
 
