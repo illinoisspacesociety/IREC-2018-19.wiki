@@ -5,6 +5,7 @@ I want this to be a place where we keep some documentation as a trial run for th
 Here are the main pages for this wiki:
 * [Hybrid Engine Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Hybrid-Engine-Design)
 * [Structural Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Structural-Design)
+* [Flow System Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Flow-System-Design)
 * [Electronics Systems](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Electronic-Systems)
 * [Documentation](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Documentation)
 * [IREC Rules and Regulations]()
