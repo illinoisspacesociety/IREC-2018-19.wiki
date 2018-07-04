@@ -1,2 +1,6 @@
 ## [Procedures]()
 ## [Safety Sheets]()
+## [Rules and Regulations for IREC]()
+## [ISS By-Laws]()
+## [Team Rules]()
+## [Hot Fire Precautions and Warnings]()
