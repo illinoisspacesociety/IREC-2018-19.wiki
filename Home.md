@@ -18,3 +18,4 @@ Each page will have other pages linked inside of it for each of its separate sec
 * Tim Cochrane: [tcochran@illinois.edu]()
 * Debra Larson: [dlarson@illinois.edu]()
 ### Project Software Flowchart
+![](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Media/IREC%20flowchart.PNG)
