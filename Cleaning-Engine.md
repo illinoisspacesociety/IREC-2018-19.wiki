@@ -1,3 +1,4 @@
+## Cleaning the Engine Mk. 1
 There isn't too much to cleaning the engine and its parts. Since the fuel is paraffin wax and the oxidizer is nitrous oxide, there isn't much left over except for some carbon and other smelly bits from the nitrocellulose oreos. There are some helpful tips though:
 
 * Disassemble the engine and check for any major pitting or cracks or burn marks on the casing, precombustor, nozzle, and especially the nozzle. Due to the speed of the exhaust, the nozzle needs to have a very smooth surface, or else it could start to melt at any point where there is a protrusion or pit. 
