@@ -1,4 +1,4 @@
-This project would not have been possible for the Illinois Space Society SEDs Chapter without the help of our generous sponsors.  All of our sponsors and any links to their websites are listed below.
+This project would not have been possible for the Illinois Space Society SEDs Chapter without the help of our generous sponsors.  All of our sponsors and any links to their websites are listed below. We are extremely thankful for all of our sponsors and would love to help you get in touch with them if you are interested in their services.  If you would like further information on a company, their services, or how to contact them; email our project manager at averykm2@illinois.edu
 
 ## Sponsors
 ### [Lindell Aerial Ag Service](https://www.lindellaerialag.com/)
