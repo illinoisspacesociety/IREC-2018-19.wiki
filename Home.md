@@ -10,6 +10,7 @@ Here are the main pages for this wiki:
 * [ISS Documentation](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Documentation)
 * [IREC Regulations and Rocket Requirements]()
 * [Project Budget]()
+
 Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. If you just want a general overview, check out the [Index](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Index).
 
 ## General Resources
