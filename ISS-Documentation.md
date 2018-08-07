@@ -1,6 +1,6 @@
 ## [Procedures]()
 ## [Safety Documents]()
-## [Rules and Regulations for IREC]()
+## [IREC Rules and Regulations]()
 ## [ISS By-Laws]()
 ## [Team Rules]()
 ## [Rocket Requirements]()
