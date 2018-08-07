@@ -13,8 +13,12 @@ Here are the main pages for this wiki:
 Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. If you just want a general overview, check out the [Index](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Index).
 
 ## General Resources
-### Emails
+### Department Emails
 * Tim Cochrane: [tcochran@illinois.edu]()
 * Debra Larson: [dlarson@illinois.edu]()
+### ISS Contacts
+* _Society President_ Sara Legg: legg2@illinois.edu
+* _Society Technical Director_ Connor Latham: connorl2@illinois.edu
+* _IREC Project Manager_ Avery Moore: averykm2@illinois.edu
 ### Project Software Flowchart
 ![](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Media/IREC%20flowchart.PNG)
