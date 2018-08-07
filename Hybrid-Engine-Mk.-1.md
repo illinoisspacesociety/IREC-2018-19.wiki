@@ -8,4 +8,4 @@ ISS's first Hybrid engine, Mk. 1 (we need a better nickname for this engine, I'm
 ## Post-Combustion Chamber
 ## Nozzle
 ## Sensors
-## [Cleaning the Engine](https://github.com/illinoisspacesociety/IREC-2018-19.wiki.git)
+## [Cleaning the Engine](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Cleaning-Engine-Mk.-1)
