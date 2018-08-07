@@ -7,7 +7,7 @@ Here are the main pages for this wiki:
 * [Structural Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Structural-Design)
 * [Flow System Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Flow-System-Design)
 * [Electronics Systems](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Electronic-Systems)
-* [Documentation](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Documentation)
+* [ISS Documentation](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Documentation)
 * [IREC Regulations and Rocket Requirements]()
 
 Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. If you just want a general overview, check out the [Index](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Index).
