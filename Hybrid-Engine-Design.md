@@ -4,7 +4,7 @@ This page holds the links to the other design pages. These pages will be filled 
 This is an overview of the first iteration of ISS's hybrid rocket engine, which started development way back in 2014 or something. It goes over each of the parts listed below. 
 ## [Hybrid Engine Mk. 2]()
 ## [Hot Fires]()
-## [Cleaning the Engine](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Cleaning-Engine-Mk.-1)
+## [Cleaning the Engine](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Cleaning-Engine)
 ## [Test Stand]()
 ## General Resources
 * [Book](https://github.com/illinoisspacesociety/IREC-2018-19/blob/master/Hybrid%20Engines.pdf)
