@@ -2,6 +2,7 @@
 ## [Materials Comparisons]()
 ## [Modelling]()
 ## [Strength Testing]()
+## [Building Process]()
 ## General Resources
 * [Fibre Glast Learning Center](https://www.fibreglast.com/category/Learning_Center)
 ### Materials Sources
