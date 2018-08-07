@@ -9,7 +9,6 @@ Here are the main pages for this wiki:
 * [Electronics Systems](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Electronic-Systems)
 * [ISS Documentation](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/ISS-Documentation)
 * [Project Budget]()
-* [Corporate Sponsorship](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Corporate-Sponsorship)
 
 Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. If you just want a general overview, check out the [Index](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Index).
 
