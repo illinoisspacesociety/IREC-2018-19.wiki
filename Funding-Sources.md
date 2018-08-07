@@ -6,5 +6,5 @@ There are a lot of on-campus organizations. ISS already makes use of some like S
     * General list of orgs on campus, not comprehensive
 * [Student Sustainability Committee](https://ssc.sustainability.illinois.edu/?page_id=2087)
     * Only use for "green" project ideas
+* Aerospace Department RSO Funding
 ## Alumni
-## Corporate
