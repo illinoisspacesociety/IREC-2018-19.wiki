@@ -2,8 +2,8 @@ This project would not have been possible for the Illinois Space Society SEDs Ch
 
 ## Sponsors
 ### [Lindell Aerial Ag Service](https://www.lindellaerialag.com/)
-![](https://github.com/illinoisspacesociety/IREC-2018-19/blob/master/Media/Lindell%20Aerial%20Ag%20Service.png)
+![](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Coporate%20Sponsorship/Sponsor%20Logos/Lindell%20Aerial%20Ag%20Service.png)
 ### [Magnesium Elektron](https://www.magnesium-elektron.com/)
-![](https://github.com/illinoisspacesociety/IREC-2018-19/blob/master/Media/magnesium-logo.svg)
+![]https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Coporate%20Sponsorship/Sponsor%20Logos/magnesium-logo.svgg)
 ### [Serra Ventures](http://serraventures.com/)
-![](https://github.com/illinoisspacesociety/IREC-2018-19/blob/master/Media/Serra%20Ventures.png)
+![](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Coporate%20Sponsorship/Sponsor%20Logos/Serra%20Ventures.png)
