@@ -17,7 +17,7 @@ Each page will have other pages linked inside of it for each of its separate sec
 * Tim Cochrane: [tcochran@illinois.edu]()
 * Debra Larson: [dlarson@illinois.edu]()
 ### ISS Contacts
-* _Society President_ Sara Legg: legg2@illinois.edu
+* **Society President** Sara Legg: legg2@illinois.edu
 * _Society Technical Director_ Connor Latham: connorl2@illinois.edu
 * _IREC Project Manager_ Avery Moore: averykm2@illinois.edu
 ### Project Software Flowchart
