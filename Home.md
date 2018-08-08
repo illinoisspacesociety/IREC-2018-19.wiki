@@ -18,7 +18,7 @@ Each page will have other pages linked inside of it for each of its separate sec
 * Debra Larson: [dlarson@illinois.edu]()
 ### ISS Contacts
 * **Society President** Sara Legg: legg2@illinois.edu
-* _Society Technical Director_ Connor Latham: connorl2@illinois.edu
-* _IREC Project Manager_ Avery Moore: averykm2@illinois.edu
+* **Society Technical Director** Connor Latham: connorl2@illinois.edu
+* **IREC Project Manager** Avery Moore: averykm2@illinois.edu
 ### Project Software Flowchart
 ![](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Media/IREC%20flowchart.PNG)
