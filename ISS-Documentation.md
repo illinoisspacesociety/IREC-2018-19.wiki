@@ -1,7 +1,7 @@
 ## [Procedures]()
 ## [Task Histories]()
 ## [Safety Documents]()
-## [IREC Rules and Regulations]()
+## [IREC Rules and Regulations](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Competition%20Documents/IREC%20Rules%202018.pdf)
 ## [ISS By-Laws]()
 ## [Team Rules]()
 ## [Rocket Requirements]()
