@@ -8,4 +8,4 @@ This project would not have been possible for the Illinois Space Society SEDs Ch
 ### [Serra Ventures](http://serraventures.com/)
 ![](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Coporate%20Sponsorship/Sponsor%20Logos/Serra%20Ventures.png)
 
-### [Previous Page](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Project-Budget-and-Funding)
+[Previous Page](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Project-Budget-and-Funding)
