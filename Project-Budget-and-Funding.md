@@ -15,3 +15,5 @@ There are a lot of on-campus organizations. ISS already makes use of some like S
     * Only use for "green" project ideas
 * Aerospace Department RSO Funding
 ### Alumni
+
+### [Previous Page](https://github.com/illinoisspacesociety/IREC-2018-19/wiki)
