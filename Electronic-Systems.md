@@ -16,6 +16,7 @@ Adafruit is literally the same thing as Sparkfun, just another supplier. Look he
 ### [Omega Engineering](https://www.omega.com/)
 Omega has tons and tons of high quality sensors and data acquisition equipment but most of it is extremely expensive. Make these some of your final purchases if there's even enough money in the end to spend. Most of the time, this stuff isn't even worth it if you can't make other, cheap stuff work first, so make sure it WORKS before trying to use these parts. You don't need them yet. It's for lab work. Don't try yet. Please. 
 ### [National Instruments](http://www.ni.com/en-us.html)
+National Instruments has a lot of data acquisition computer equipment. They also have a ton of tutorials covering the setup and operation of their equipment. Check out the [National Instruments PDFs]()
 ## Software
 ### Arduino C and C++
 ### Perfectflite
