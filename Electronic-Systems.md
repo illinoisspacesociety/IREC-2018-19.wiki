@@ -21,7 +21,15 @@ National Instruments has a lot of data acquisition computer equipment. They also
 ### [Arduino C](https://www.arduino.cc/reference/en/) and [C++](http://www.cplusplus.com/reference/)
 Arduino C is not all too different from C++ so these two are included together. I will split this into two sections, one for resources for Arduino and one for C++. Remember, check online first, there is usually a library (bundle of software) out there already for something you want to do. Get used to just using other people's stuff. 
 #### Arduino
+* [Arduino Reference](https://www.arduino.cc/reference/en/)
+* [Arduino IDE Download](https://www.arduino.cc/en/Main/Software)
+* [Arduino Getting Started](https://www.arduino.cc/en/Guide/HomePage)
+* [Arduino Tutorials Page](https://www.arduino.cc/en/Tutorial/HomePage)
+* [Arduino Forum](https://forum.arduino.cc/)
 #### C++
+* [C++ Reference](http://www.cplusplus.com/reference/)
+* [Pretty Good C++ Tutorial, there's tons of them if you dont like this one](https://www.tutorialspoint.com/cplusplus/index.htm)
+* 
 ### Perfectflite
 ### Telemetrum
 ### Atom
