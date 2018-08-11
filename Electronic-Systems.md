@@ -18,7 +18,10 @@ Omega has tons and tons of high quality sensors and data acquisition equipment b
 ### [National Instruments](http://www.ni.com/en-us.html)
 National Instruments has a lot of data acquisition computer equipment. They also have a ton of tutorials covering the setup and operation of their equipment. Check out the [National Instruments How-To](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Electronics/Measurement_System_Build_Guide.pdf) for Data Acquisition Computers (DACs).
 ## Software
-### Arduino C and C++
+### [Arduino C](https://www.arduino.cc/reference/en/) and [C++](http://www.cplusplus.com/reference/)
+Arduino C is not all too different from C++ so these two are included together. I will split this into two sections, one for resources for Arduino and one for C++. Remember, check online first, there is usually a library (bundle of software) out there already for something you want to do. Get used to just using other people's stuff. 
+#### Arduino
+#### C++
 ### Perfectflite
 ### Telemetrum
 ### Atom
