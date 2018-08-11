@@ -22,7 +22,8 @@ National Instruments has a lot of data acquisition computer equipment. They also
 ### Perfectflite
 ### Telemetrum
 ### Atom
-### 
+### Simulink
+### Labview
 ## General Resources
 
 ### [Previous Page](https://github.com/illinoisspacesociety/IREC-2018-19/wiki)
