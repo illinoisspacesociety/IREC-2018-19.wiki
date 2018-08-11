@@ -4,3 +4,6 @@ Most of the time a servo needs a separate power source since it will brown out (
 * Try to use female pins as often as you can for power supplies unless it is a permanent or pseudo-permanent connection (hot gluing to a breadboard). 
 
 ## Data Corruption on Breakout Boards
+Sometimes the data on the breakout boards can show up as corrupted on an SD card. If thats the case, just power cycle the Arduino (off/on) and reinsert the SD card. Check that data is being written properly again and be on your merry way. 
+
+I'm not sure what causes it exactly. The one time it happened was after taking down about a few thousand pounds of birds' nests. Maybe wet pieces of the straw fell on it. Or it was a plague the dead birds cursed us with. Regardless, it doesn't seem likely, just try to cover the Arduino and make sure you aren't operating in a super humid environment. We may want to look at sealed electronics for the rocket. Pretty easy to seal up electronics in cases with molded silicone and 3D-printed cases. 
