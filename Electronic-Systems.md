@@ -45,6 +45,8 @@ Perfectflite is a software for taking the data off the Stratologger altimeters.
 Telemetrum and the AltOS software are the other brand of altimeters we use. It has GPS and a few other nicer features than just the stratologger altimeters. 
 ### [Atom](https://atom.io/)
 Atom.io is a software editor with tons of supported environments. It also has github integration (though I have found it easier to not use it, just keep it separate). There are plenty of other things it can do than just that, explore it. 
+### [Rocket Propulsion Analysis](http://propulsion-analysis.com/index.htm)
+This is a super useful tool for getting all the basic parameters of a rocket engine. This includes stagnation temps and pressures, true flame temperatures, enthalpies, entropies, yada yada, just check it out for yourself. The demo version supplies plenty of information, and can even do dimensioning for you, so it isn't necessary to buy the full version as long as you know what you are doing. Also check out the theory [here](http://w.lpre.de/theory.htm).
 ### Simulink
 ### Labview
 ## General Resources
