@@ -1,4 +1,3 @@
-## Software
 ### [Arduino C](https://www.arduino.cc/reference/en/) and [C++](http://www.cplusplus.com/reference/)
 Arduino C is not all too different from C++ so these two are included together. I will split this into two sections, one for resources for Arduino and one for C++. Remember, check online first, there is usually a library (bundle of software) out there already for something you want to do. Get used to just using other people's stuff. 
 #### Arduino
