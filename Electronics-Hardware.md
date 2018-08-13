@@ -1,3 +1,6 @@
+# Microcontrollers
+There are tons of microcontrollers to choose from. Here are some really popular ones for controlling projects, and ones that may be relevant to this project. 
+
 ## [Arduino](https://www.arduino.cc/)
 
 ![alt text](http://full-parts.com/media/catalog/product/cache/1/thumbnail/1000x/17f82f742ffe127f42dca9de82fb58b1/a/r/arduino_3.jpg)
