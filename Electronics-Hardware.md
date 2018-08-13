@@ -8,7 +8,7 @@ Arduino is very very useful for a lot of smaller projects. I (this is Connor btw
 Check out a bunch of the forums for it. It has a lot of ideas and answers to questions and issues you may encounter. It uses things called "breakout boards" for most cases and these are discussed more in the "Sparkfun" section. 
 
 Also look at the [Common Arduino Problems](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Common-Arduino-Problems) page that we have set up on the wiki where we write about some common problems that we could have solved if we just looked at the forums or a youtube video. 
-## [Sparkfun](https://www.sparkfun.com/)
+## [Sparkfun](https://www.sparkfun.com/) ![alt text](http://www.nmmesa.org/wp-content/uploads/sparkfun-logo.jpg)
 Sparkfun is a really useful website with cheap breakout boards. These boards have a variety of sensors that are ready for use (as in you have to program for them, but once wired properly should work, no fiddling with other parts of an electronic circuit). 
 
 Usually Sparkfun has the tutorials for the boards they are offering on the website, so make sure to look at those before giving up on getting something to work. They should also have documentation for the different sensors being used in case you want to make a custom PCB that integrates many sensors in one piece (like our own custom flight computer).
