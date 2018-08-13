@@ -1,6 +1,3 @@
-## Overview
-This is the page for a few of the different electronics and the softwares that we use too. If you click on the titles of things, it should usually bring you to a relevant website. If there are more than one, they will be listed below. 
-## Hardware
 ### [Arduino](https://www.arduino.cc/)
 Arduino is very very useful for a lot of smaller projects. I (this is Connor btw) personally don't think it has the capability to run controls for a rocket that is to be as large as the one for IREC. However, it could be a good little slave (look up slave/master control) to something like a Raspberry Pi. We will use them for now until we learn to offload processing to something like a full blown processor. 
 
