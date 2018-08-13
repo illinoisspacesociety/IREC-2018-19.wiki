@@ -1,3 +1,5 @@
+# Integrated Circuits and Sensors
+https://learn.sparkfun.com/tutorials/integrated-circuits
 # Microcontrollers
 There are tons of microcontrollers to choose from. Here are some really popular ones for controlling projects, and ones that may be relevant to this project. 
 
