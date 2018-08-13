@@ -29,3 +29,5 @@ Atom.io is a software editor with tons of supported environments. It also has gi
 This is a super useful tool for getting all the basic parameters of a rocket engine. This includes stagnation temps and pressures, true flame temperatures, enthalpies, entropies, yada yada, just check it out for yourself. The demo version supplies plenty of information, and can even do dimensioning for you, so it isn't necessary to buy the full version as long as you know what you are doing. Also check out the theory [here](http://w.lpre.de/theory.htm).
 ## Simulink
 ## Labview
+
+## [Previous Page](https://github.com/illinoisspacesociety/IREC-2018-19/wiki)
