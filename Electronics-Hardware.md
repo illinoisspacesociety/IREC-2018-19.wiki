@@ -10,7 +10,7 @@ There are tons of microcontrollers to choose from. Here are some really popular 
 
 Arduino is very very useful for a lot of smaller projects. I (this is Connor btw) personally don't think it has the capability to run controls for a rocket that is to be as large as the one for IREC. However, it could be a good little slave (look up slave/master control) to something like a Raspberry Pi. We will use them for now until we learn to offload processing to something like a full blown processor. 
 
-Check out a bunch of the forums for it. It has a lot of ideas and answers to questions and issues you may encounter. It uses things called "breakout boards" for most cases and these are discussed more in the "Sparkfun" section. 
+Check out a bunch of the forums for it. It has a several potential solutions to questions and issues you may encounter. It uses things called "breakout boards" for most cases and these are discussed more in the "Sparkfun" section. 
 
 Also look at the [Common Arduino Problems](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Common-Arduino-Problems) page that we have set up on the wiki where we write about some common problems that we could have solved if we just looked at the forums or a youtube video. 
 # Microcontroller Addons and Sensors
