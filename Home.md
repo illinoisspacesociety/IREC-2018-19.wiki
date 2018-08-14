@@ -6,7 +6,8 @@ Here are the main pages for this wiki:
 * [Hybrid Engine Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Hybrid-Engine-Design)
 * [Structural Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Structural-Design)
 * [Flow System Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Flow-System-Design)
-* [Electronics Systems](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Electronic-Systems)
+* [Electronics Hardware](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Electronics-Hardware)
+* [Electronics Software](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Electronics-Software)
 * [ISS Documentation](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/ISS-Documentation)
 * [Project Budget and Funding](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Project-Budget-and-Funding)
 
