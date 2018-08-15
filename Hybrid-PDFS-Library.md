@@ -2,3 +2,10 @@
 
 Focuses on the injector and its effect on combustion stability.  This was one key source used when designing the injector for the Mk.1 and will be used for the Mk.2 hybrid engine. 
 ***
+[***Stanford Thesis***]()
+
+***
+[***Design and Fabrication of Hybrid Rocket Motor***](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Engine%20and%20Fluid%20Systems/General%20Hybrid%20PDFs/Hybrid%20Engine%20from%20Start%20to%20Finish.pdf)
+
+This document has a lot of great material on fuel grain composition and manufacturing as well as great documentation of their test results.  This document will influence our fuel grain procedures heavily in the beginning of the 2018-19 school year. 
+***
