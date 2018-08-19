@@ -9,3 +9,7 @@ Focuses on the injector and its effect on combustion stability.  This was one ke
 
 This document has a lot of great material on fuel grain composition and manufacturing as well as great documentation of their test results.  This document could influence our fuel grain procedures heavily in the beginning of the 2018-19 school year. 
 ***
+[***Nitrous Oxide Thermophysical Properties***](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Engine%20and%20Fluid%20Systems/NOS%20Safety%20PDFs/NOS%20Thermophysical%20Properties.pdf)
+
+You will likely want to know the thermophysical properties of Nitrous. It is important to know how it interacts with temperature, especially since our tanks will only be rated to certain pressures. 
+***
