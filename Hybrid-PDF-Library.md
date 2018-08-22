@@ -3,7 +3,7 @@
 Focuses on the injector and its effect on combustion stability.  This was one key source used when designing the injector for the Mk.1 and will be used for the Mk.2 hybrid engine. 
 ***
 [***Stanford Thesis***](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Engine%20and%20Fluid%20Systems/General%20Hybrid%20PDFs/Stanford%20Thesis.pdf)
-
+Describes the process at which this research group at Stanford designed and tested their hybrid engine.  This document was reference for much of the hybrid engine Mk. 1 design.
 ***
 [***Design and Fabrication of Hybrid Rocket Motor***](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Engine%20and%20Fluid%20Systems/General%20Hybrid%20PDFs/Hybrid%20Engine%20from%20Start%20to%20Finish.pdf)
 
