@@ -6,6 +6,6 @@ This is an overview of the first iteration of ISS's hybrid rocket engine, which 
 ## [Cleaning the Engine](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Cleaning-Engine)
 ## [Test Stand](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Test-Stand)
 ## General Resources
-* [Book](https://github.com/illinoisspacesociety/IREC-2018-19/blob/master/Hybrid%20Engines.pdf)
+* [Book]()
 * [PDFs](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Hybrid-PDF-Library)
 ### [Previous Page](https://github.com/illinoisspacesociety/IREC-2018-19/wiki)
