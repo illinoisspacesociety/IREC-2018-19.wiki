@@ -3,12 +3,12 @@
 I want this to be a place where we keep some documentation as a trial run for the future of how github could be used by ISS. This wiki is just like any other, which is a good thing because wikis are incredibly dope. This is also a fairly simple way to organize our information. The language the pages are in is known as [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and is very simple to use and format in a very clean way (none of this needs to look particularly pretty). This wiki will hopefully serve as an easier resource for important file navigation as the project continues to build and develop; edited by the project leads and any other willing participants! 
 
 Here are the main pages for this wiki:
-* [Avionics Team](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Avionics-Team)
-* [Payload Team](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Payload-Team)
-* [Propulsion Team](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Propulsion-Team)
-* [Structures Team](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Structures-Team)
-* [ISS Documentation](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/ISS-Documentation)
-* [Project Budget and Funding](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Project-Budget-and-Funding)
+* # [Avionics Team](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Avionics-Team)
+* # [Payload Team](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Payload-Team)
+* # [Propulsion Team](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Propulsion-Team)
+* # [Structures Team](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Structures-Team)
+* # [ISS Documentation](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/ISS-Documentation)
+* # [Project Budget and Funding](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Project-Budget-and-Funding)
 
 Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. If you just want a general overview, check out the [Index](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Index).
 
