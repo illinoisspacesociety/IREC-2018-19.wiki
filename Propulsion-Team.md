@@ -5,4 +5,4 @@ rasmont2@illinois.edu
 # [Hybrid Engine Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Hybrid-Engine-Design)
 # [Structural Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Structural-Design)
 # [Flow System Design](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Flow-System-Design)
-# [Task Histories]()
+# [Task Histories](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Task-History-Library)
