@@ -16,7 +16,7 @@ Each page will have other pages linked inside of it for each of its separate sec
 ### IREC Project Contacts
 * **IREC Project Manager** Avery Moore: averykm2@illinois.edu
 * **Avionics Team Lead** Destiny Fawley: dfawley2@illinois.edu
-* **Payload Team Lead** Augusto Dantas de Oliveira: dantasd2@illinois.edu
+* **Payload Team Lead** Augusto Dantas De Oliveira: dantasd2@illinois.edu
 * **Propulsion Team Lead** Nicolas Rasmont: rasmont2@illinois.edu
 * **Structures Team Lead** Ali Lasemi: alasem2@illinois.edu
 ### Department Emails
