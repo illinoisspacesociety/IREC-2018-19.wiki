@@ -18,7 +18,7 @@ Each page will have other pages linked inside of it for each of its separate sec
 * **Avionics Team Lead** Destiny Fawley: dfawley2@illinois.edu
 * **Payload Team Lead** Augusto Dantas de Oliveira: dantasd2@illinois.edu
 * **Propulsion Team Lead** Nicolas Rasmont: rasmont2@illinois.edu
-* ** Structures Team Lead** Ali Lasemi: alasem2@illinois.edu
+* **Structures Team Lead** Ali Lasemi: alasem2@illinois.edu
 ### Department Emails
 * Tim Cochrane: [tcochran@illinois.edu]()
 * Debra Larson: [dlarson@illinois.edu]()
