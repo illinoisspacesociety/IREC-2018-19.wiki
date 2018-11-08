@@ -14,12 +14,17 @@ Here are the main pages for this wiki:
 Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. If you just want a general overview, check out the [Index](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Index).
 
 ## General Resources
+### IREC Project Contacts
+* **IREC Project Manager** Avery Moore: averykm2@illinois.edu
+* **Avionics Team Lead** Destiny Fawley: dfawley2@illinois.edu
+* **Payload Team Lead** Augusto Dantas de Oliveira: dantasd2@illinois.edu
+* **Propulsion Team Lead** Nicolas Rasmont: rasmont2@illinois.edu
+* ** Structures Team Lead* Ali Lasemi: alasem2@illinois.edu
 ### Department Emails
 * Tim Cochrane: [tcochran@illinois.edu]()
 * Debra Larson: [dlarson@illinois.edu]()
 ### ISS Contacts
 * **Society President** Sara Legg: legg2@illinois.edu
 * **Society Technical Director** Connor Latham: connorl2@illinois.edu
-* **IREC Project Manager** Avery Moore: averykm2@illinois.edu
 ### Project Software Flowchart
 ![](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Media/IREC%20flowchart.PNG)
