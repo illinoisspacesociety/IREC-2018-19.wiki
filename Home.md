@@ -11,8 +11,6 @@ I want this to be a place where we keep some documentation as a trial run for th
 * # [ISS Documentation](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/ISS-Documentation)
 * # [Project Budget and Timeline](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Project-Budget-and-Timeline)
 
-Each page will have other pages linked inside of it for each of its separate sections. These are just the roots of whatever this wiki will be. If you just want a general overview, check out the [Index](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Index).
-
 ## General Resources
 ### IREC Project Contacts
 * **IREC Project Manager** Avery Moore: averykm2@illinois.edu
