@@ -1,5 +1,6 @@
-# [Fuel Grain]()
+# [Fuel Grain](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Fuel-Grain)
 # [Thermal Protection System]()
+# [Injector](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Injector)
 # [Feed System]()
 # [Engine Performance Simulation]()
 # [Ground Feed System Design]()
