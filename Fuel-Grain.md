@@ -12,9 +12,7 @@ Diameter: 3.2834646 in or .0834 m
 
 Length: 11.77165 in or .299 m 
 ## Preliminary Grain Testing
-1/3 Length of Final Fuel Grain
-
-Manufactured with the Laboratory Process
+1/3 Length of Final Fuel Grain Manufactured with the Laboratory Process
 * Paraffin Wax
 * Paraffin Wax + 40% Aluminum
 * Paraffin Wax and Fuel Grain Lattice
