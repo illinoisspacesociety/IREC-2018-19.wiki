@@ -1,5 +1,10 @@
 ## Materials
+* Paraffin Wax
+* 30 Micron Aluminum Powder
+* 
 ## Manufacturing Process
+# Laboratory Manufacturing Process
+# Industrial Manufacturing Process
 ## Fuel Grain Dimensions
 Diameter: 3.2834646 in or .0834 m
 
