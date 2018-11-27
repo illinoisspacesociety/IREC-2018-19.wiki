@@ -3,7 +3,7 @@
 
 Chosen for it increased regression rate in comparison to other hybrid fuel grain waxes.  We also already had this material and have worked with it in the past. 
 * 30 Micron Aluminum Powder
-* 3D Printed Fuel Grain Lattice in PLC
+* 3D Printed Fuel Grain Lattice in PLA
 ## Manufacturing Process
 ### Laboratory Manufacturing Process
 ### Industrial Manufacturing Process
