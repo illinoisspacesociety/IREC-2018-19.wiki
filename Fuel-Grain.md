@@ -7,6 +7,7 @@ Chosen for it increased regression rate in comparison to other hybrid fuel grain
 Chosen for its cheaper cost in comparison to aluminium powder measured in nm thicknesses. Its addition should increase the regression rate of our fuel thus increasing thrust and total impulse. 
 * ### 3D Printed Fuel Grain Lattice in PLA
 ## Manufacturing Processes
+![](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Propulsion/PDR/Flow%20Chart.PNG)
 ### Laboratory Manufacturing Process
 ### Industrial Manufacturing Process
 ## Fuel Grain Dimensions
