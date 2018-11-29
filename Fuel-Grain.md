@@ -26,6 +26,7 @@ Length: 11.77165 in or .299 m
 
 ## Resources
 [Manufacturing Processes of Paraffin Fuel Grains](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Propulsion/PDR/Saccone-2015.pdf)
+
 [Nano-Sized Aluminum](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Propulsion/PDR/Nano-Sized%20Aluminum%20and%20Boron-Based%20Solid%20Fuel%20Characterization%20in%20a%20Hybrid%20Rocket%20Engine.pdf)
 
 ***
