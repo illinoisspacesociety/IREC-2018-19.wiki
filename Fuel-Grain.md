@@ -9,6 +9,8 @@ Chosen for its cheaper cost in comparison to aluminium powder measured in nm thi
 ## Manufacturing Processes
 ![](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Propulsion/PDR/Flow%20Chart.PNG)
 ### Laboratory Manufacturing Process
+
+Using a 3D printed mold with a removable base, the wax will be melted in, combined with the aluminum and poured into the mold. The base of the mold must either be screwed into the cylinder or clamped so that there is no spilling of hot wax from the bottom of the mold.  The removable base will allow easier removal of the grain once solidified.  If using a fuel grain lattice, this will be placed in the mold before the pour.  
 ### Industrial Manufacturing Process
 
 ## Fuel Grain Dimensions
