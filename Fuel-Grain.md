@@ -24,5 +24,9 @@ Length: 11.77165 in or .299 m
 3. Paraffin Wax and Fuel Grain Lattice
 4. Paraffin Wax, Fuel Grain Lattice, and 40% Aluminum
 
+## Resources
+[Manufacturing Processes of Paraffin Fuel Grains](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Propulsion/PDR/Saccone-2015.pdf)
+[Nano-Sized Aluminum](https://github.com/illinoisspacesociety/IREC-Resources/blob/master/Propulsion/PDR/Nano-Sized%20Aluminum%20and%20Boron-Based%20Solid%20Fuel%20Characterization%20in%20a%20Hybrid%20Rocket%20Engine.pdf)
+
 ***
 [Previous Page](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Preliminary-Design-Review)
