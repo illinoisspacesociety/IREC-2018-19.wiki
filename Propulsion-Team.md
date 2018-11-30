@@ -1,6 +1,6 @@
-## Propulsion Team Lead: Nicolas Rasmont
-#Propulsion Team Members: Vignesh Sella, Andrew Larkey
-rasmont2@illinois.edu
+## Propulsion Team Lead: Nicolas Rasmont (rasmont2@illinois.edu)
+# Propulsion Team Members: Vignesh Sella, Andrew Larkey
+
 ***
 # 1. IREC 2018-19 Hybrid engine 
 ## 1. 1. [Preliminary Design Portal](https://github.com/illinoisspacesociety/IREC-2018-19/wiki/Preliminary-Design-Review)
