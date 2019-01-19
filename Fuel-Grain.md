@@ -13,6 +13,8 @@ Chosen for its cheaper cost in comparison to aluminium powder measured in nm thi
 Using a 3D printed mold with a removable base, the wax will be melted in, combined with the aluminum and poured into the mold. The base of the mold must either be screwed into the cylinder or clamped so that there is no spilling of hot wax from the bottom of the mold.  The removable base will allow easier removal of the grain once solidified.  If using a fuel grain lattice, this will be placed in the mold before the pour.  
 ### Industrial Manufacturing Process
 
+Instead of pouring hot wax and letting it solidify, this method entails pouring molten wax into the combustion chamber and using a rotary machine to cast the grain. The rotary machine spins the combustion chamber at a certain rate along the latitudinal axis. Although this method is more expensive due to the machining involved, it produces consistent and better results. The fuel grains produced experience less volumetric shrinking and are more uniform than the laboratory method.
+
 ## Fuel Grain Dimensions
 Diameter: 3.2834646 in or .0834 m
 
